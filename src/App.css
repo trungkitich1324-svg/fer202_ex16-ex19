@@ -1,0 +1,133 @@
+.app-shell {
+  width: min(1120px, calc(100% - 32px));
+  margin: 0 auto;
+  padding: 32px 0;
+}
+
+.exercise-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 18px;
+}
+
+.exercise-card,
+.animal-card {
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  background: var(--panel);
+  box-shadow: 0 12px 30px rgba(15, 23, 42, 0.08);
+}
+
+.exercise-card {
+  padding: 24px;
+  text-align: left;
+}
+
+.exercise-card h2,
+.animal-card h3 {
+  margin: 0 0 14px;
+}
+
+.exercise-card-wide {
+  grid-column: 1 / -1;
+}
+
+.counter-value {
+  color: var(--text-h);
+  font-size: 1.15rem;
+  font-weight: 700;
+  margin-bottom: 18px;
+}
+
+.snapshot-value {
+  margin: -8px 0 18px;
+}
+
+.button-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+button {
+  min-height: 40px;
+  border: 1px solid #0f766e;
+  border-radius: 6px;
+  padding: 8px 14px;
+  color: #ffffff;
+  background: #0f766e;
+  font: inherit;
+  font-weight: 700;
+  cursor: pointer;
+  transition:
+    background 0.2s,
+    border-color 0.2s,
+    transform 0.2s;
+}
+
+button:hover {
+  border-color: #115e59;
+  background: #115e59;
+  transform: translateY(-1px);
+}
+
+button:focus-visible {
+  outline: 3px solid rgba(20, 184, 166, 0.35);
+  outline-offset: 2px;
+}
+
+.animal-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 14px;
+}
+
+.animal-card {
+  display: flex;
+  min-height: 250px;
+  flex-direction: column;
+  justify-content: space-between;
+  padding: 18px;
+}
+
+.animal-card h3 {
+  color: var(--text-h);
+  font-size: 1.35rem;
+}
+
+.scientific-name {
+  color: #475569;
+  font-style: italic;
+}
+
+dl {
+  display: grid;
+  gap: 10px;
+  margin: 18px 0;
+}
+
+dl div {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  border-bottom: 1px solid var(--border);
+  padding-bottom: 8px;
+}
+
+dt {
+  color: #475569;
+  font-weight: 700;
+}
+
+dd {
+  margin: 0;
+  color: var(--text-h);
+  text-align: right;
+}
+
+@media (max-width: 900px) {
+  .exercise-grid,
+  .animal-grid {
+    grid-template-columns: 1fr;
+  }
+}
